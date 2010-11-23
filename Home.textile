@@ -5,6 +5,7 @@ To run this application you need to have [[GNU Radio 3.3|http://gnuradio.org]] w
 Currently implemented functions:
 
 * Set USRP frequency, RF gain and bandwidth (250k, 500k, 1M, 2m or 4M)
+* Select USRP subdevice and antenna on the command line
 * Show USRP spectrum 
 * Variable bandpass filter
 * AM, SSB, FNN and FMW demodulators
