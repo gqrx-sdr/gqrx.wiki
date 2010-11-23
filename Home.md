@@ -15,6 +15,8 @@ To start the receiver execute the gqrx.py Python script. Use -h to see a list of
 
 [[http://lh6.ggpht.com/_6Fbe1pOKyOs/TOwzRxmCZsI/AAAAAAAAFJs/NPoLu-XGehc/s640/gqrx.png]]
 
+[[Hi-res image|http://picasaweb.google.com/lh/photo/XrGp6Xp8teG3tYjDLtLx0A?feat=directlink]]
+
 If you have problems with audio while changing receiver settings at runtime you can try to apply this patch: [[https://gist.github.com/664132]]
 
 I have also made some modifications to the gr-qtgui code (enable grid, nicer colors and less vertical space) which are avaialble in this patch: [[https://gist.github.com/668462]]. This is not mandatory though, just part of the experiment.
