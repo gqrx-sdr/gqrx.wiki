@@ -13,7 +13,7 @@ Currently implemented functions:
 
 To start the receiver execute the gqrx.py Python script. Use -h to see a list of command line options.
 
-"!http://lh6.ggpht.com/_6Fbe1pOKyOs/TOwzRxmCZsI/AAAAAAAAFJs/NPoLu-XGehc/s640/gqrx.png!":http://picasaweb.google.com/lh/photo/XrGp6Xp8teG3tYjDLtLx0A?feat=directlink
+"!http://lh6.ggpht.com/_6Fbe1pOKyOs/TOwzRxmCZsI/AAAAAAAAFJs/NPoLu-XGehc/s800/gqrx.png!":http://picasaweb.google.com/lh/photo/XrGp6Xp8teG3tYjDLtLx0A?feat=directlink
 
 If you have problems with audio while changing receiver settings at runtime you can try to apply this patch: [[https://gist.github.com/664132]]
 
