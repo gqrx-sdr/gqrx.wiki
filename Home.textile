@@ -28,4 +28,4 @@ h2. Design
 
 The diagram below shows a high level design of the receiver, in particular how the blocks are switched in/out in various operating modes.
 
-"!http://lh6.ggpht.com/_6Fbe1pOKyOs/TO2BO51JknI/AAAAAAAAFLE/kJdhA3iRm1s/s800/GQRXflowgraph.png!":http://picasaweb.google.com/lh/photo/c0_2Cx-4Yzegxxm_MkeTaA?feat=directlink
+"!http://lh4.ggpht.com/_6Fbe1pOKyOs/TO2azLges7I/AAAAAAAAFLc/fwT4TY2fOD8/s800/GQRXflowgraph.png!":http://picasaweb.google.com/lh/photo/KCCyNKwTNMLZksfgEoaPYw?feat=directlink
