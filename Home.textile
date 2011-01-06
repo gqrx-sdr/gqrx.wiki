@@ -1,6 +1,6 @@
 Gqrx is an experimental software defined AM/FM/SSB receiver implemented in GNU Radio and Qt user interface.
 
-To run this application you need to have [[GNU Radio 3.3|http://gnuradio.org]] with the gr-qtgui component installed, as well as a USRP1. Of course, it can be modified to use USRP2 or you can use the UHD branch.
+To run this application you need to have [[GNU Radio 3.3|http://gnuradio.org]] with the gr-qtgui component installed, as well as a USRP1. Of course, it can be modified to use USRP2 or you can use the [[UHD branch|https://github.com/csete/gqrx/tree/uhd]].
 
 Currently implemented functions:
 
