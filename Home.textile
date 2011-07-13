@@ -1,3 +1,8 @@
+*Note:*
+This page describes the original gqrx code, which was implemented in python. This code now resides in the python and python-uhd branches, whereas the master branch contains the new C++ only version of gqrx. Description of the C++ version will be added once it becomes generally useful.
+
+***
+
 Gqrx is an experimental software defined AM/FM/SSB receiver implemented in GNU Radio and Qt user interface.
 
 To run this application you need to have [[GNU Radio 3.3|http://gnuradio.org]] with the gr-qtgui component installed, as well as a USRP1. Of course, it can be modified to use USRP2 or you can use the [[UHD branch|https://github.com/csete/gqrx/tree/uhd]].
