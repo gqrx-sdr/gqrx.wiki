@@ -1,36 +1,19 @@
-*Note:*
-This page describes the original gqrx code, which was implemented in python. This code now resides in the python and python-uhd branches, whereas the master branch contains the new C++ only version of gqrx. Description of the C++ version will be added once it becomes generally useful.
+Gqrx is a software defined AM/FM/SSB receiver powered by [[GNU Radio|http://gnuradio.org]] and the [[Qt GUI toolkit|http://qt.nokia.com]]. Currently it can process I/Q data from Funcube Dongle devices but UHD support is planned as well.
 
-***
+Dependencies:
 
-Gqrx is an experimental software defined AM/FM/SSB receiver implemented in GNU Radio and Qt user interface.
+* gnuradio-core 3.4.0-101 or later
+* gnuradio-audio 3.4.0-101 or later
+* gr-fcd (https://github.com/csete/gr-fcd)
+* Qt 4.7 (available in all recent Linux)
 
-To run this application you need to have [[GNU Radio 3.3|http://gnuradio.org]] with the gr-qtgui component installed, as well as a USRP1. Of course, it can be modified to use USRP2 or you can use the [[UHD branch|https://github.com/csete/gqrx/tree/uhd]].
+"!http://farm7.static.flickr.com/6012/5988937126_3e1f091c83_z.jpg!":http://www.flickr.com/photos/csete/5988937126/
 
-Currently implemented functions:
-
-* Set USRP frequency, RF gain and bandwidth (250k, 500k, 1M, 2m or 4M)
-* Select USRP subdevice and antenna on the command line
-* Show USRP spectrum 
-* Variable bandpass filter
-* AM, SSB, FNN and FMW demodulators
-* AGC in AM and SSB modes
-* One click recording of audio into .wav file and playback of last recorded audio file
-
-To start the receiver execute the gqrx.py Python script. Use -h to see a list of command line options.
-
-"!http://lh6.ggpht.com/_6Fbe1pOKyOs/TOwzRxmCZsI/AAAAAAAAFJs/NPoLu-XGehc/s800/gqrx.png!":http://picasaweb.google.com/lh/photo/XrGp6Xp8teG3tYjDLtLx0A?feat=directlink
-
-If you have problems with audio while changing receiver settings at runtime you can try to apply this patch: [[https://gist.github.com/664132]] -- note that this has been fixed in the GNU Radio repository in December 2010.
-
-I have also made some modifications to the gr-qtgui code in order to enable grid, have nicer colors and take up less vertical space to better fit on laptop screens. These changes are available in this patch: [[https://gist.github.com/668462]]. This is not mandatory though, just part of the experiment.
-
-You can modify the GUI by opening the gqrx_qtgui.ui file in Qt Designer. If you make changes you have to recompile the UI code using:
-
-@pyuic4 gqrx_qtgui.ui -o gqrx_qtgui.py@
+Binary and souce packages of official releases are uploaded to https://sourceforge.net/projects/gqrx/
 
 h2. Design
 
+_Needs update_
 The diagram below shows a high level design of the receiver, in particular how the blocks are switched in/out in various operating modes.
 
-"!http://lh4.ggpht.com/_6Fbe1pOKyOs/TO2azLges7I/AAAAAAAAFLc/fwT4TY2fOD8/s800/GQRXflowgraph.png!":http://picasaweb.google.com/lh/photo/KCCyNKwTNMLZksfgEoaPYw?feat=directlink
+"!http://farm4.static.flickr.com/3486/5740287176_ca4cb782fb_z.jpg!":http://www.flickr.com/photos/csete/5740287176/
