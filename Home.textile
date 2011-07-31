@@ -13,7 +13,6 @@ Binary and souce packages of official releases are uploaded to https://sourcefor
 
 h2. Design
 
-_Needs update_
 The diagram below shows a high level design of the receiver, in particular how the blocks are switched in/out in various operating modes.
 
-"!http://farm4.static.flickr.com/3486/5740287176_ca4cb782fb_z.jpg!":http://www.flickr.com/photos/csete/5740287176/
+"!http://farm4.static.flickr.com/3486/5740287176_a617aa31c7_z.jpg!":http://www.flickr.com/photos/csete/5740287176/
