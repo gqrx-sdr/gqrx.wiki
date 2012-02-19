@@ -9,7 +9,7 @@ Dependencies:
 
 "!http://farm7.static.flickr.com/6012/5988937126_3e1f091c83_z.jpg!":http://www.flickr.com/photos/csete/5988937126/
 
-Binary and souce packages of official releases are uploaded to https://sourceforge.net/projects/gqrx/
+Binary and souce packages of official releases are uploaded to [[https://sourceforge.net/projects/gqrx/]]
 
 h2. Design
 
