@@ -1,3 +1,5 @@
+(Needs update)
+
 Gqrx is a software defined AM/FM/SSB receiver powered by [[GNU Radio|http://gnuradio.org]] and the [[Qt GUI toolkit|http://qt.nokia.com]]. Currently it can process I/Q data from Funcube Dongle devices but UHD support is planned as well.
 
 Dependencies:
