@@ -8,7 +8,7 @@ _TODO: Describe the parameters_
 
 ### Sub-device
 
-_TBD_
+See [Specifying the Subdevice to Use](http://files.ettus.com/uhd_docs/manual/html/general.html#specifying-the-subdevice-to-use)
 
 ### LO offset
 
