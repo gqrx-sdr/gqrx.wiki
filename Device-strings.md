@@ -18,4 +18,6 @@ The following example uses 15.9 MHz LO offset on a USRP B100:
 
 `label=wbx,type=b100,uhd,subdev=A:0,lo_offset=15.9e6`
 
-See the [Two-stage tuning process](http://files.ettus.com/uhd_docs/manual/html/general.html#two-stage-tuning-process "UHD - General Application Notes") section in the UHD manual.
+References:
+- [Feature announcement](https://groups.google.com/d/topic/gqrx/zkM5fWYbHwI/discussion) by Darren GØHWW. Also check out his [screenshots](http://www.g0hww.net/2012/11/advanced-tuning-for-uhd-in-gqrx.html).
+- [Two-stage tuning process](http://files.ettus.com/uhd_docs/manual/html/general.html#two-stage-tuning-process "UHD - General Application Notes") section in the UHD manual.
