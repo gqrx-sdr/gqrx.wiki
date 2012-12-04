@@ -1,4 +1,4 @@
-Thanks to the device discovery API in gr-osmosdr, gqrx will automatically detect supported. In most cases you can simply use the default device strings suggested by the driver, however, in some cases it can be of advantage to tune the device strings for better performance. This page collects tips and tricks for configuring various devices.
+Thanks to the device discovery API in gr-osmosdr, gqrx will automatically detect and enumerate supported devices attach to the computer. In most cases you can simply use the default device specification strings suggested by the driver, however, in some cases it can be of advantage to adjust the device strings for better performance. This page collects tips and tricks for configuring various devices.
 
 _TODO: Add screenshot of I/O device selector_
 
