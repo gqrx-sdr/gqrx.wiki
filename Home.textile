@@ -1,19 +1,19 @@
 (Needs update)
 
-Gqrx is a software defined AM/FM/SSB receiver powered by [[GNU Radio|http://gnuradio.org]] and the [[Qt GUI toolkit|http://qt.nokia.com]]. Currently it can process I/Q data from Funcube Dongle devices but UHD support is planned as well.
+Gqrx is an experimental software defined AM/FM/SSB receiver powered by [[GNU Radio|http://gnuradio.org]] and the [[Qt GUI toolkit|http://qt.nokia.com]]. Currently it can process I/Q data from Funcube Dongle, RTL-SDR and UHD devices.
 
 Dependencies:
 
-* gnuradio-core 3.5 or later
-* pulseaudio
-* libusb-1.0
+* gnuradio-core 3.6 or later
+* gr-osmosdr
+* pulseaudio (recommended on linux)
 * Qt 4.7 (available in all recent Linux)
 
 "!http://farm7.static.flickr.com/6012/5988937126_3e1f091c83_z.jpg!":http://www.flickr.com/photos/csete/5988937126/
 
 Binary and souce packages of official releases are uploaded to [[https://sourceforge.net/projects/gqrx/]]
 
-h2. Design
+h2. Design (outdated)
 
 The diagram below shows a high level design of the receiver, in particular how the blocks are switched in/out in various operating modes.
 
