@@ -9,7 +9,7 @@ Dependencies:
 * pulseaudio (recommended on linux)
 * Qt 4.7 (available in all recent Linux)
 
-"!http://farm7.static.flickr.com/6012/5988937126_3e1f091c83_z.jpg!":http://www.flickr.com/photos/csete/5988937126/
+"!http://farm9.staticflickr.com/8198/8244467223_6575c49f44_z.jpg!":http://www.flickr.com/photos/csete/8244467223/
 
 Binary and souce packages of official releases are uploaded to [[https://sourceforge.net/projects/gqrx/]]
 
