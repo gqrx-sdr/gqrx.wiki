@@ -18,6 +18,10 @@ To enable direct sampling mode (i.e. reception of 0-28 MHz) on RTL2832U-based de
 
 See [Specifying the Subdevice to Use](http://files.ettus.com/uhd_docs/manual/html/general.html#specifying-the-subdevice-to-use)
 
+### USRP1 with LFRX
+
+`subdev=B:A,type=usrp1,uhd`
+
 ### LO offset
 
 [USRP](https://www.ettus.com/product) devices by [Ettus Research](http://www.ettus.com/) have a hardware feature to tune the local oscillator on the daughterboard. This can be used to move the intermediate frequency effectively moving most spurii out of the spectrum of interest (including the DC spike).
