@@ -3,6 +3,7 @@ Thanks to the device discovery API in gr-osmosdr, gqrx will automatically detect
 _TODO: Add screenshot of I/O device selector_
 
 _TODO: Describe the parameters_
+Some info is available on the GrOsmoSDR wiki page: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
 
 ## RTL-SDR
 
