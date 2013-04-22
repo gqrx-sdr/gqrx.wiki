@@ -13,6 +13,12 @@ To enable direct sampling mode (i.e. reception of 0-28 MHz) on RTL2832U-based de
 
 `direct_samp=1`
 
+### Offset tuning
+
+To enable offset tuning (non-zero IF) on dongles with E4000 tuner:
+
+`offset_tune=1`
+
 ## USRP
 
 ### Sub-device
