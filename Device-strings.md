@@ -1,9 +1,8 @@
 Thanks to the device discovery API in gr-osmosdr, gqrx will automatically detect and enumerate supported devices attach to the computer. In most cases you can simply use the default device specification strings suggested by the driver, however, in some cases it can be of advantage to adjust the device strings for enhanced functionality or better performance. This page collects tips and tricks for configuring various devices.
 
-_TODO: Add screenshot of I/O device selector_
+The possible parameters used in the device strings are described on the GrOsmoSDR wiki page: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
 
-_TODO: Describe the parameters_
-Some info is available on the GrOsmoSDR wiki page: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
+_TODO: Add screenshot of I/O device selector_
 
 ## RTL-SDR
 
