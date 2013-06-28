@@ -7,7 +7,7 @@ Dependencies:
 * gnuradio-core 3.6 or later
 * gr-osmosdr
 * pulseaudio (recommended on linux)
-* Qt 4.7 (available in all recent Linux)
+* Qt 4.7, 4.8 or 5 (available in all recent Linux)
 
 "!http://farm9.staticflickr.com/8198/8244467223_921aeb194d_z.jpg!":http://www.flickr.com/photos/csete/8244467223/
 
