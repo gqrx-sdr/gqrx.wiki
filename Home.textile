@@ -18,7 +18,7 @@ h3. Dependencies
 
 h3. User documentation
 * Installation guide
-* "Device strings":Device-strings -- used when specifying input devices.
+* "Device strings":wiki/Device-strings -- used when specifying input devices.
 
 h3. Developer documentation
-* "Gqrx design":Design
+* "Gqrx design":wiki/Design
