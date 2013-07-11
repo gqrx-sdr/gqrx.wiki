@@ -22,3 +22,6 @@ h3. User documentation
 
 h3. Developer documentation
 * "Gqrx design":wiki/Design
+
+h3. Gqrx on other servers
+* "Mac OS X package":http://dekar.wc3edit.net/2012/09/30/osx-port-of-the-awesome-gqrx-sdr-software/ by Elias Önal
