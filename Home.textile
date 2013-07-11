@@ -1,20 +1,24 @@
-(Needs update)
+Gqrx is an experimental software defined radio receiver powered by [[GNU Radio|http://gnuradio.org]] and the [[Qt GUI toolkit|http://qt.nokia.com]]. Currently it can process I/Q data from Funcube Dongle, RTL-SDR and UHD devices.
 
-Gqrx is an experimental software defined AM/FM/SSB receiver powered by [[GNU Radio|http://gnuradio.org]] and the [[Qt GUI toolkit|http://qt.nokia.com]]. Currently it can process I/Q data from Funcube Dongle, RTL-SDR and UHD devices.
+h3. Supported hardware
 
-Dependencies:
+Gqrx uses the "gr-osmosdr":http://sdr.osmocom.org/trac/wiki/GrOsmoSDR package as input source and will therefore support any device with support compiled into gr-osmosdr. This includes:
+* "Funcube Dongle Pro":http://www.funcubedongle.com/ (not Pro+)
+* "Universal Software Radio Peripheral":http://www.ettus.com/ (USRP) by Ettus Research
+* "RTL2832U-based DVB-T dongles":http://sdr.osmocom.org/trac/wiki/rtl-sdr (aka. rtlsdr)
+* "HackRF":http://greatscottgadgets.com/hackrf/ by Great Scott Gadgets
+* Sysmocom "OsmoSDR":http://sdr.osmocom.org/trac/
 
-* gnuradio-core 3.6 or later
-* gr-osmosdr
-* pulseaudio (recommended on linux)
+h3. Dependencies
+* gnuradio 3.7 or later (components TBD...)
+* gr-iqbal (optional)
+* gr-osmosdr with its dependencies
+* pulseaudio (optional and on linux only)
 * Qt 4.7, 4.8 or 5 (available in all recent Linux)
 
-"!http://farm9.staticflickr.com/8198/8244467223_921aeb194d_z.jpg!":http://www.flickr.com/photos/csete/8244467223/
+h3. User documentation
+* Installation guide
+* "Device strings":Device-strings -- used when specifying input devices.
 
-Binary and source packages of official releases are uploaded to [[https://sourceforge.net/projects/gqrx/]]
-
-h2. Design (outdated)
-
-The diagram below shows a high level design of the receiver, in particular how the blocks are switched in/out in various operating modes.
-
-"!http://farm4.static.flickr.com/3486/5740287176_a617aa31c7_z.jpg!":http://www.flickr.com/photos/csete/5740287176/
+h3. Developer documentation
+* "Gqrx design":Design
