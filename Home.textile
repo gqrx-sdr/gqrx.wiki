@@ -3,7 +3,7 @@ Gqrx is an experimental software defined radio receiver powered by [[GNU Radio|h
 h3. Supported hardware
 
 Gqrx uses the "gr-osmosdr":http://sdr.osmocom.org/trac/wiki/GrOsmoSDR package as input source and will therefore support any device with support compiled into gr-osmosdr. This includes:
-* "Funcube Dongle Pro":http://www.funcubedongle.com/ (not Pro+)
+* "Funcube Dongle Pro and Pro+":http://www.funcubedongle.com/
 * "Universal Software Radio Peripheral":http://www.ettus.com/ (USRP) by Ettus Research
 * "RTL2832U-based DVB-T dongles":http://sdr.osmocom.org/trac/wiki/rtl-sdr (aka. rtlsdr)
 * "HackRF":http://greatscottgadgets.com/hackrf/ by Great Scott Gadgets
